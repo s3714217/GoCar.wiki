@@ -9,8 +9,8 @@
     * [Developing Tools](https://github.com/s3714217/GoCar/wiki)
     * [System architecture](https://github.com/s3714217/GoCar/wiki)
     * [Functionalities](https://github.com/s3714217/GoCar/wiki)
-  * Database
-* [Manual]
+  - Database
+* Manual
   * Admin Manual
     * [How to use](https://github.com/s3714217/GoCar/wiki)
   * User Manual
