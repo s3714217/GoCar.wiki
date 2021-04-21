@@ -1,3 +1,3 @@
 # Summary
-# Cloud Service used
+# Cloud Service
 # Cost and Fee
