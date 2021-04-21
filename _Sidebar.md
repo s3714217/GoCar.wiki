@@ -1,18 +1,18 @@
 * [Home](https://github.com/s3714217/GoCar/wiki)
 * [Installation and Running](https://github.com/s3714217/GoCar/wiki/Installation-and-Running-Instructions)
 * [Technical Explanation](https://github.com/s3714217/GoCar/wiki)
-  iOS App
+  * iOS App
     * [Developing Tools](https://github.com/s3714217/GoCar/wiki)
     * [System architecture](https://github.com/s3714217/GoCar/wiki)
     * [Functionalities](https://github.com/s3714217/GoCar/wiki)
-  Admin Website
+  * Admin Website
     * [Developing Tools](https://github.com/s3714217/GoCar/wiki)
     * [System architecture](https://github.com/s3714217/GoCar/wiki)
     * [Functionalities](https://github.com/s3714217/GoCar/wiki)
-  Database
+  * Database
 * [Manual]
-    Admin Manual
+  * Admin Manual
     * [How to use](https://github.com/s3714217/GoCar/wiki)
-    User Manual
+  * User Manual
     * [How to use](https://github.com/s3714217/GoCar/wiki)
 * [Release Notes](https://github.com/s3714217/GoCar/wiki/Release-Notes)
