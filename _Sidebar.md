@@ -8,6 +8,8 @@
   * [Admin Website](https://github.com/s3714217/GoCar/wiki)
   * [Database](https://github.com/s3714217/GoCar/wiki)
 * [Manual](https://github.com/s3714217/GoCar/wiki)
+  * [Website Manual](https://github.com/s3714217/GoCar/wiki)
+  * [User Manual](https://github.com/s3714217/GoCar/wiki)
 * [Testing](https://github.com)
   * [Website Testing](https://github.com/s3714217/GoCar/wiki)
   * [User Testing](https://github.com/s3714217/GoCar/wiki)
