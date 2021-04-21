@@ -1,5 +1,7 @@
 * [Home](https://github.com/s3714217/GoCar/wiki)
 * [Installation and Running](https://github.com/s3714217/GoCar/wiki/Installation-and-Running-Instructions)
+  * [iOS App]
+  * [Website]
 * [Technical Explanation](https://github.com/s3714217/GoCar/wiki)
   * iOS App
     * [Developing Tools](https://github.com/s3714217/GoCar/wiki)
