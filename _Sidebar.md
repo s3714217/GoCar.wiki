@@ -9,8 +9,6 @@
   * [Database](https://github.com/s3714217/GoCar/wiki)
 * [Manual](https://github.com/s3714217/GoCar/wiki)
 * [Testing](https://github.com)
-  * Website Testing
-    * [Test Plan and Result](https://github.com/s3714217/GoCar/wiki)
-  * User Testing
-    * [Test Plan and Result](https://github.com/s3714217/GoCar/wiki)
+  * [Website Testing](https://github.com/s3714217/GoCar/wiki)
+  * [User Testing](https://github.com/s3714217/GoCar/wiki)
 * [Release Notes](https://github.com/s3714217/GoCar/wiki/Release-Notes)
