@@ -1,4 +1,3 @@
-# Something about us
-# Roles
+# Development Team
 # Degree undertaking
-# Course undertaking (programming project 1)
+# Programming Project 1
