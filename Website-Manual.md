@@ -1,7 +1,7 @@
 1 GoCar Website
 1.1 Login Page
 
-![](https://drive.google.com/file/d/1zdxyKjBnBXOLbw8mtXGjmALEMyhoZotG/view?usp=sharing)
+(https://drive.google.com/file/d/1zdxyKjBnBXOLbw8mtXGjmALEMyhoZotG/view?usp=sharing)
 Figure 1: Screenshot of Login Page
 The screenshot above shows the login page for administrators. It will require registration prior to accessing the web portal. The administrator should only provide their username and password details to access the web portal.
 
