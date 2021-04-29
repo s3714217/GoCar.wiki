@@ -1,0 +1,4 @@
+# Technical Environment of iOS App
+The iOS application makes use of a variety of languages, frameworks and libraries including Swift, Cloud Firestore and MapKit. The iOS application was developed using Swift and Cloud Firebase. Cloud Firestore/Firebase was selected as the main database due to its compatibility for both web and mobile applications. 
+
+The database’s functionality enables the website to retrieve updated data from the iOS application and display these changes directly. Swift is the primary language to develop iOS applications and MapKit was utilized since it enables users to interact with the map and pinpoints the addresses of the parking and car locations from the database. Another reason why MapKit was chosen instead of Google Map API is the cost. While Google Maps cost $2 every 1000 responses, Map Kit is offered for free to any iOS user. 
