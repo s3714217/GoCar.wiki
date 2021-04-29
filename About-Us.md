@@ -1,6 +1,6 @@
 # Development Team
 * Thien Nguyen: Team Leader\Scrum Master & Full-Stack iOS Developer
-* * Role includes developing the iOS application including both the front-end and back-end software, delegating tasks to team members and leading the team to complete the scrum-based project
+  * Role includes developing the iOS application including both the front-end and back-end software, delegating tasks to team members and leading the team to complete the scrum-based project
 
 * Anthony Pham: Tester, Documentation Writer & Database Administrator.
 * * Role includes testing the web application as an end-user and providing test results and identified bugs to development team, writing the documentation and administering the database
