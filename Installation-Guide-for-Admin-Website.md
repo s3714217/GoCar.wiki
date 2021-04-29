@@ -6,7 +6,7 @@
 
 3. From the prompt clone the repository using the git command: git clone https://github.com/s3714217/GoCar.git
 
-4. Navigate into the cloned directory
+4. Navigate into the cloned directory "AdminWeb"
 
 5. Deploy the website to Google App Engine: gcloud app deploy
 
