@@ -12,6 +12,6 @@
 
 6. Run the deployed website: gcloud app browse 
 
-# Known Issue
+# Known Issues
 
 No currently known issues
