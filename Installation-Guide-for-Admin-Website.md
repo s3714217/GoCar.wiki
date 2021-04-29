@@ -1,6 +1,4 @@
-# Installation Guide
-
-## Steps
+# Steps
 
 1. Install git
 
