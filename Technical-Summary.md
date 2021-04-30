@@ -14,7 +14,9 @@ The cloud platform we use is Google Cloud Platform. Below is a list of services 
 * Google Cloud Storage\Firebase Storage: Stores images for the website and iOS application
 * Cloud Functions: Used for the iOS application functionally
 
-# Cost and Fees (Assuming the app is in production) 
+# Cost and Fees 
+
+Assuming the app is in a production environment: 
 
 * Google App Engine: For the standard F1 instance, exceeding the free tier limits is $0.068 per hour or $48.96 per month
 * Firebase: Blaze Plan
