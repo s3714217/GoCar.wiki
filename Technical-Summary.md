@@ -8,10 +8,13 @@ The website is hosted through Google Cloud Platform, whilst both the website and
 The cloud platform we use is Google Cloud Platform. Below is a list of services that are used on the platform and their purpose:
 
 * Google App Engine: Hosts the website
-* Firebase: Google platform to build web applications and apps (has services and integrates with Google Cloud Platform)
-* Cloud Firestore: A NoSQL database that stores information for both the website and iOS app
-* Google Cloud Storage\Firebase Storage: Stores images for the website and iOS app
-* Cloud Functions: Used for iOS app functionally
+* Firebase: Google platform to build web applications and mobile apps (has services and integrates with Google Cloud Platform)
+* Firebase Authentication: Authenticates users to login to the iOS application
+* Cloud Firestore: A NoSQL database that stores information for both the website and iOS application
+* Google Cloud Storage\Firebase Storage: Stores images for the website and iOS application
+* Cloud Functions: Used for the iOS application functionally
 
-# Cost and Fee
+# Cost and Fees
+
+
 
