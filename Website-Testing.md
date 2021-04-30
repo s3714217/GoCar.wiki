@@ -7,9 +7,9 @@ The main objective for GoCar Admin website is to ensure that all the individual 
 
 For testing the website there will be two different phase:
 
-    - **Unit Testing** which will be conducted in house. 
+    - Unit Testing which will be conducted in house. 
 
-    - **Usability** Testing conducted by a third party.
+    - Usability Testing conducted by a third party.
 
 ## Unit Testing
 
