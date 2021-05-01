@@ -21,7 +21,8 @@ Assuming the app is in a production environment:
 * Google App Engine: For the standard F1 instance, exceeding the free tier limits is $0.068 per hour or $48.96 per month
 * Firebase: Blaze Plan
 * Firebase Authentication: Free, except for Phone Authentication
-* Cloud Firestore: Stored data $0.18/GiB
+* Cloud Firestore: 
+  * Stored data $0.18/GiB
   * Document reads: $0.06/100K
   * Document writes: $0.18/100K
   * Document deletes: $0.02/100K
