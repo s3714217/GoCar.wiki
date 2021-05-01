@@ -8,9 +8,11 @@
 
 4. Navigate into the cloned directory "AdminWeb"
 
-5. Deploy the website to Google App Engine: gcloud app deploy
+5. Install the Google Cloud SDK
 
-6. Run the deployed website: gcloud app browse 
+6. Deploy the website to Google App Engine using the command: gcloud app deploy
+
+7. Run the deployed website using the command: gcloud app browse 
 
 # Known Issues
 
