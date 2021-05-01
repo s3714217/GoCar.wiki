@@ -10,9 +10,11 @@
 
 5. Install the Google Cloud SDK
 
-6. Deploy the website to Google App Engine using the command: gcloud app deploy
+6. Set the project to deploy into using the command: gcloud config set project gocarrmit
 
-7. Run the deployed website using the command: gcloud app browse 
+7. Deploy the website to Google App Engine using the command: gcloud app deploy
+
+8. Run the deployed website using the command: gcloud app browse 
 
 # Known Issues
 
