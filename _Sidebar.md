@@ -10,7 +10,7 @@
 * [Manual](https://github.com/s3714217/GoCar/wiki/Manual)
   * [Website Manual](https://github.com/s3714217/GoCar/wiki/Website-Manual)
   * [User Manual](https://github.com/s3714217/GoCar/wiki/iOS-App-Manual)
-* [Testing](https://github.com)
+* [Testing](https://github.com/s3714217/GoCar/wiki/Testing)
   * [Website Testing](https://github.com/s3714217/GoCar/wiki/Website-Testing)
   * [User Testing](https://github.com/s3714217/GoCar/wiki/User-Testing)
 * [Release Notes](https://github.com/s3714217/GoCar/wiki/Release-Notes)
