@@ -1,0 +1,1 @@
+This section consists of the manual for the [admin website](https://github.com/s3714217/GoCar/wiki/Website-Manual) and the [iOS application](https://github.com/s3714217/GoCar/wiki/iOS-App-Manual).
