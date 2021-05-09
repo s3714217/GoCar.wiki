@@ -1,4 +1,4 @@
 # Technical Environment of iOS App
-The iOS application makes use of a variety of languages, frameworks and libraries including Swift, Cloud Firestore and MapKit. The iOS application was developed using Swift and Cloud Firebase. Cloud Firestore/Firebase was selected as the main database due to its compatibility for both web and mobile applications. 
+The iOS application makes use of a variety of languages, frameworks and libraries including Swift, Cloud Firebase/Firestore and MapKit. Cloud Firestore/Firebase was selected as the main database due to its compatibility for both web and mobile applications. 
 
 The database’s functionality enables the website to retrieve updated data from the iOS application and display these changes directly. Swift is the primary language to develop iOS applications and MapKit was utilized since it enables users to interact with the map and pinpoints the addresses of the parking and car locations from the database.
