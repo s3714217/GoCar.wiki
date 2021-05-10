@@ -1,4 +1,3 @@
-# GoCar Website Manual
 ## 1.1 Login Page
 
 ![Figure 1](https://user-images.githubusercontent.com/42113257/116393953-a8145480-a865-11eb-9ff6-ad5a0b820ee6.png)
