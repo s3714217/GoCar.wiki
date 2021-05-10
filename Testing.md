@@ -1,1 +1,1 @@
-This section consists of the testing process and objectives for the [admin wesbite](https://github.com/s3714217/GoCar/wiki/Website-Testing) and the [iOS application](https://github.com/s3714217/GoCar/wiki/User-Testing).
+This section consists of the testing process and objectives for the [admin wesbite](https://github.com/s3714217/GoCar/wiki/Website-Testing) and the [iOS application](https://github.com/s3714217/GoCar/wiki/iOS-Testing).
