@@ -1,4 +1,3 @@
-# Technical Environment of Admin Website
 The website makes use of a variety of languages, frameworks and libraries including HTML5, JavaScript, JQuery, Bootstrap, CSS, Google App Engine and Cloud Firestore. The website is hosted using Google App Engine since it enables the flexibility of deploying and running our website regardless of the frameworks and languages involved. 
 
 ### Front-End Languages & Frameworks
