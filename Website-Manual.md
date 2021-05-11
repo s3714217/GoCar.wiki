@@ -84,6 +84,7 @@ Under the “More Actions” column, there are now three buttons accessible to v
 
 
 ## 1.7 Admin Management Page
+![Figure 14](https://user-images.githubusercontent.com/42113257/117744377-e4738780-b24b-11eb-8a8f-68fdef3ebaa6.png)
 The screenshot above shows the Admin Management page that displays the complete list of administrators from the database. Administrators can only change their password and cannot change the password of other administrators. 
 
 
