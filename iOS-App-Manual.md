@@ -1,5 +1,3 @@
-![Picture14](https://user-images.githubusercontent.com/42113257/117953427-5c7ba380-b359-11eb-9dfb-2629654342ac.png)
-
 ## 2.1 Sign Up
 ![Picture1](https://user-images.githubusercontent.com/42113257/117953432-5d143a00-b359-11eb-81f5-1098d4e1f2cb.png)
 ![Picture2](https://user-images.githubusercontent.com/42113257/117953435-5dacd080-b359-11eb-923c-34a3b36a1649.png)
@@ -33,3 +31,7 @@ To Logout from the application, the user simply needs to navigate to the Account
 ![Picture12](https://user-images.githubusercontent.com/42113257/117953461-61d8ee00-b359-11eb-9a6f-ac0c4b6b39f5.png)
 ![Picture13](https://user-images.githubusercontent.com/42113257/117953462-62718480-b359-11eb-9095-e93edca371d3.png)
 Users can view a specific car details by pressing the car pin on the map and selecting any car available at the location, then it will redirect to a page with the selected car details. 
+
+## 2.5 Filter Car
+![Picture14](https://user-images.githubusercontent.com/42113257/117953427-5c7ba380-b359-11eb-9dfb-2629654342ac.png)
+Users can press on the filter icon on the top right of the explore page redirecting to the screenshot page above shows filters option with type, model and distance. Users can apply filters according to their preference. After applying the filters, the available cars showing on the explore page will only display according to the filters.
