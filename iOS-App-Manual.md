@@ -48,9 +48,13 @@ Users can press on the filter icon on the top right of the explore page redirect
 
 ## 2.6 Account Verification
 ![Picture15](https://user-images.githubusercontent.com/42113257/118346562-e311ca00-b57f-11eb-8c33-5f7415202c93.png)
+
 ![Picture16](https://user-images.githubusercontent.com/42113257/118346563-e311ca00-b57f-11eb-83e1-7f126ae610a4.png)
+
 ![Picture17](https://user-images.githubusercontent.com/42113257/118346564-e3aa6080-b57f-11eb-973f-2bfbd1f7cbbb.png)
+
 ![Picture18](https://user-images.githubusercontent.com/42113257/118346566-e442f700-b57f-11eb-9d89-1fcaebf1ebb5.png)
+
 Before users could start renting a car, they must verify their account by uploading their driving license and filling in their contact number. 
 
 If a user is not verified, the system will pop out a notification asking the user to verify before booking as shown in figure 16. 
