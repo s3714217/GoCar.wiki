@@ -47,6 +47,10 @@ Users can view a specific car details by pressing the car pin on the map and sel
 Users can press on the filter icon on the top right of the explore page redirecting to the screenshot page above shows filters option with type, model and distance. Users can apply filters according to their preference. After applying the filters, the available cars showing on the explore page will only display according to the filters.
 
 ## 2.6 Account Verification
+![Picture15](https://user-images.githubusercontent.com/42113257/118346562-e311ca00-b57f-11eb-8c33-5f7415202c93.png)
+![Picture16](https://user-images.githubusercontent.com/42113257/118346563-e311ca00-b57f-11eb-83e1-7f126ae610a4.png)
+![Picture17](https://user-images.githubusercontent.com/42113257/118346564-e3aa6080-b57f-11eb-973f-2bfbd1f7cbbb.png)
+![Picture18](https://user-images.githubusercontent.com/42113257/118346566-e442f700-b57f-11eb-9d89-1fcaebf1ebb5.png)
 Before users could start renting a car, they must verify their account by uploading their driving license and filling in their contact number. 
 
 If a user is not verified, the system will pop out a notification asking the user to verify before booking as shown in figure 16. 
