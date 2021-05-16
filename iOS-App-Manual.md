@@ -132,6 +132,8 @@ The screenshot above shows that user can change their contact number under the C
 ### 2.11.2 Change Contact Number - Failure Validation
 > ![Picture42](https://user-images.githubusercontent.com/42113257/118346592-ec9b3200-b57f-11eb-8dac-66457545ab17.png)
 
+The screenshot above shows the user attempting to change their contact number with an invalid phone number. Due to the system’s input validation, it will prevent the user from changing the contact number and will display an appropriate error message.  
+
 ## 2.12 Support Contact
 ### 2.12.1 View FAQs & Help
 > ![Picture43](https://user-images.githubusercontent.com/42113257/118346593-ec9b3200-b57f-11eb-8e85-eb51b9c58f88.png)
