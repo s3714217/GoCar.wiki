@@ -12,7 +12,7 @@
   * Role includes designing the prototype for both the web application and the iOS application, whilst directly communicating with the project sponsor
 
 * Jason Theodore Chandra: Front-End Web Developer & Documentation Writer. 
-  * Role includes developing the front-end software of the application and writing the documentation
+  * Role includes developing the front-end software of the application fixing any bugs found and writing the documentation
 
 
 # Degree Undertaking
