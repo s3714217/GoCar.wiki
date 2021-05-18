@@ -97,6 +97,7 @@ In order to return the car, users should navigate to ‘Trip’ on the navigatio
 > ![Picture32](https://user-images.githubusercontent.com/42113257/118346581-e907ab00-b57f-11eb-857c-22343aacc86d.png)
 > ![Picture33](https://user-images.githubusercontent.com/42113257/118346582-e907ab00-b57f-11eb-9dee-532d76f6c0b4.png)
 > ![Picture34](https://user-images.githubusercontent.com/42113257/118346583-e9a04180-b57f-11eb-975e-600a42998638.png)
+> ![Screenshot 2021-05-18 201156](https://user-images.githubusercontent.com/42113257/118634000-6ac43680-b815-11eb-8b8e-f748b22341ae.png)
 
 The screenshots above show that the user will need to select either return the car to the pickup location or they can choose to return to any parking available. 
 Once selected, the user will press on the ‘Confirm’ button.
