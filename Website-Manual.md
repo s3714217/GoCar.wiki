@@ -53,6 +53,7 @@ Administrators can either press “Cancel” to return to the Car Management pag
 ## 1.3.5 Edit Car Page - Failure Validation
 
 ![image](https://user-images.githubusercontent.com/42113257/118748206-c7b7ff00-b89e-11eb-8479-aaf123dcdccd.png)
+
 The screenshot above shows the process of an administrator attempting to edit a car with a missing input field. As a result, the system will prevent the administrator from adding a new car into the database and will alert them by providing appropriate error messages.
 
 
