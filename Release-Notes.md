@@ -28,6 +28,15 @@
 - Added comments on JS files
 - Improved existing regex for better validation
 
+## v1.6 - Released on 23/05/2021
+### Features
+- Removed “Remove” button on admin master page
+- Improved random ID variables to prevent duplication of randomly generated IDs
+
+## v1.7 - Released on 24/05/2021
+### Bug Fixes
+- Code refactoring of random ID variables
+
 # iOS Application
 ## v1.0 - Released on 15/05/2021
 ### Features
