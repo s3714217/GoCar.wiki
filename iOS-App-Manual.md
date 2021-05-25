@@ -127,7 +127,7 @@ The screenshot above shows the user attempting to change their password with inc
 
 ## 2.11 Change Contact Information
 ### 2.11.1 Change Contact Number
-> ![Picture41](https://user-images.githubusercontent.com/42113257/118346591-ec029b80-b57f-11eb-9184-e032ba5ca389.png)
+> ![Picture3](https://user-images.githubusercontent.com/42113257/119580088-19164000-be03-11eb-828b-ac4b25cb08f5.png)
 
 The screenshot above shows that user can change their contact number under the Contact information 
 
