@@ -3,7 +3,7 @@
 > ![Picture1](https://user-images.githubusercontent.com/42113257/117953432-5d143a00-b359-11eb-81f5-1098d4e1f2cb.png)
 > ![Picture2](https://user-images.githubusercontent.com/42113257/117953435-5dacd080-b359-11eb-923c-34a3b36a1649.png)
 
-When a user first visits the app, without any account signed up previously, the user should press on “Join Us’ to sign up an account with GoCar. In the Sign Up page, a user is required to fill up his/her full name, email address (then press on the verify button), password (with minimum 6 characters) and the verification code sent to the verified email address. After everything is done, press “Accept & Continue”, the user should be redirected to the explore page in the app.
+When a user first visits the app, without any account signed up previously, the user should press on “Join Us’ to sign up an account with GoCar. In the Sign Up page, a user is required to fill up his/her full name, email address (then press on the verify button), password (with minimum 6 characters) and the verification code sent to the verified email address. After everything is done, press “Accept & Continue”, the user should be redirected to the policy privacy page. To complete the registration process, the user must click “I Agree to the Privacy Policy” and will be redirected to the explore page.
 
 ### 2.1.2 Sign Up - Email Verification
 > ![Picture3](https://user-images.githubusercontent.com/42113257/117953438-5e456700-b359-11eb-8333-1a19c0ba92e3.png)
