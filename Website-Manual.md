@@ -22,7 +22,7 @@ The recent bookings table shows bookings made by users in the past one month. It
 
 ## 1.3.1 Car Management Page
 
-![Picture1](https://user-images.githubusercontent.com/42113257/119579372-95a81f00-be01-11eb-9a70-1ae962906d8f.png)
+![Figure4](https://user-images.githubusercontent.com/42113257/119579517-e3bd2280-be01-11eb-991c-52bde7b9c27c.png)
 The screenshot above displays the Car Management page that shows the complete list of existing cars. Administrators can search for cars using the search bar or sort out any of the columns by clicking on the table headers (Car registration No., Model, etc.) to view the data in ascending or descending order. Administrators can add new cars by clicking on the “New Car” button on the top right corner and will be redirected to the Add New Car page.
 
 Under the “More Action” column, administrators can edit cars by clicking on the “Edit” button and will be redirected to the Edit Car page. Administrators can remove cars by clicking on the “Remove” button and if a car is removed, the Car Management page will reload, and the removed car will not be displayed on the table.
